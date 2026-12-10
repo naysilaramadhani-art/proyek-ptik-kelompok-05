@@ -8,3 +8,5 @@ pada mata kuliah Praktik Teknologi Informasi Komputer.
 - Belajar membuat dan berpindah branch
 - Belajar commit, push, dan Pull Request secara tim
 - Belajar menyelesaikan merge conflict
+
+Deskripsi proyek: Aplikasi inventaris sederhana.
