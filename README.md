@@ -1,2 +1,10 @@
-# proyek-ptik-kelompok-05
-Praktikum Git Branching dan Kolaborasi Tim
+# Proyek PTIK Kelompok 01
+
+## Deskripsi Proyek
+Repository ini dibuat untuk praktikum Git Branching dan Kolaborasi Tim
+pada mata kuliah Praktik Teknologi Informasi Komputer.
+
+## Tujuan
+- Belajar membuat dan berpindah branch
+- Belajar commit, push, dan Pull Request secara tim
+- Belajar menyelesaikan merge conflict
